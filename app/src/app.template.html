@@ -5,29 +5,29 @@
 <style>
 /* Layout concept: native-feeling iPhone app. Large titles, inset grouped lists, boarding-pass flight cards, bottom tab bar. */
 :root{
-  --bg:#F2F2F7; --card:#FFFFFF; --fg:#101114; --fg2:#6B6B74; --line:rgba(60,60,67,.14);
-  --accent:#0A74FF; --accent-text:#0060DF; --data:#0E9F8A; --warm-ink:#B34F00; --accent-ink:#FFFFFF; --warm:#F27A0C; --good:#27A653; --bad:#E5362F;
-  --fill:rgba(120,120,128,.13); --hero:#0C2748; --hero2:#1d1a62; --hero-fg:#FFFFFF; --hero-fg2:rgba(255,255,255,.66);
-  --ocean:#E3ECF6; --land:#FFFFFF; --border:#C7D2E0; --grat:rgba(10,40,90,.07);
-  --shadow:0 1px 2px rgba(16,17,20,.05),0 6px 20px rgba(16,17,20,.05);
-  --glass:rgba(255,255,255,.56); --glass-blur:blur(20px) saturate(1.8); --wash:rgba(82,92,230,.17); --wash2:rgba(242,122,12,.10);
-  --glass-edge:inset 0 1px 0 rgba(255,255,255,.9),inset 0 0 0 .5px rgba(255,255,255,.6),inset 0 -1px 1px rgba(255,255,255,.4),0 0 0 .5px rgba(16,17,20,.09),0 6px 22px rgba(16,17,20,.11);
+  --bg:#FFFFFF; --card:#F4F4F4; --fg:#171A20; --fg2:#5C5E62; --line:rgba(23,26,32,.11);
+  --accent:#3E6AE1; --accent-text:#2F57C4; --data:#3E6AE1; --warm-ink:#A84B00; --accent-ink:#FFFFFF; --warm:#F27A0C; --good:#2E9E4F; --bad:#D63A32;
+  --fill:rgba(92,94,98,.11); --hero:#171A20; --hero2:#2B303A; --hero-fg:#FFFFFF; --hero-fg2:rgba(255,255,255,.66);
+  --ocean:#ECEDEF; --land:#FFFFFF; --border:#CDD0D5; --grat:rgba(23,26,32,.06);
+  --shadow:none; --jet1:#8E96A3; --jet2:#D9DDE4; --jet3:#B9C0CB;
+  --glass:rgba(255,255,255,.62); --glass-blur:blur(20px) saturate(1.6);
+  --glass-edge:inset 0 1px 0 rgba(255,255,255,.9),0 0 0 .5px rgba(23,26,32,.12),0 6px 20px rgba(23,26,32,.10);
   --font:-apple-system,BlinkMacSystemFont,"SF Pro Text","Helvetica Neue",system-ui,sans-serif;
-  --round:ui-rounded,"SF Pro Rounded",-apple-system,BlinkMacSystemFont,system-ui,sans-serif;
+  --round:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",system-ui,sans-serif;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#000000; --card:#1B1C1F; --fg:#F5F5F7; --fg2:#9D9DA6; --line:rgba(255,255,255,.10);
-  --accent:#4C9BFF; --accent-text:#4C9BFF; --data:#3FD0B6; --warm-ink:#FFB36B; --accent-ink:#04101F; --warm:#FF9F43; --good:#46C46F; --bad:#FF6A63;
-  --fill:rgba(120,120,128,.26); --hero:#102240; --hero2:#1b1850; --ocean:#08111E; --land:#1A2536; --border:#2A384D; --grat:rgba(255,255,255,.05);
-  --glass:rgba(58,60,70,.52); --wash:rgba(92,84,240,.30); --wash2:rgba(242,122,12,.13);
-  --glass-edge:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 0 .5px rgba(255,255,255,.12),inset 0 -1px 1px rgba(255,255,255,.08),0 0 0 .5px rgba(0,0,0,.6),0 8px 24px rgba(0,0,0,.45);
+  --bg:#161819; --card:#222426; --fg:#F5F5F5; --fg2:#9A9DA1; --line:rgba(255,255,255,.09);
+  --accent:#3E6AE1; --accent-text:#86A6F7; --data:#6C93F5; --warm-ink:#FFB36B; --accent-ink:#FFFFFF; --warm:#FF9F43; --good:#4CC36A; --bad:#FF6A63;
+  --fill:rgba(255,255,255,.08); --hero:#222426; --hero2:#2E3236; --ocean:#111314; --land:#25282A; --border:#3A3E42; --grat:rgba(255,255,255,.04);
+  --glass:rgba(52,55,58,.55); --glass-edge:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 .5px rgba(0,0,0,.55),0 8px 22px rgba(0,0,0,.4);
+  --jet1:#8D96A6; --jet2:#FFFFFF; --jet3:#C3CBD9;
   --shadow:none; color-scheme:dark}}
 :root[data-theme="dark"]{
-  --bg:#000000; --card:#1B1C1F; --fg:#F5F5F7; --fg2:#9D9DA6; --line:rgba(255,255,255,.10);
-  --accent:#4C9BFF; --accent-text:#4C9BFF; --data:#3FD0B6; --warm-ink:#FFB36B; --accent-ink:#04101F; --warm:#FF9F43; --good:#46C46F; --bad:#FF6A63;
-  --fill:rgba(120,120,128,.26); --hero:#102240; --hero2:#1b1850; --ocean:#08111E; --land:#1A2536; --border:#2A384D; --grat:rgba(255,255,255,.05);
-  --glass:rgba(58,60,70,.52); --wash:rgba(92,84,240,.30); --wash2:rgba(242,122,12,.13);
-  --glass-edge:inset 0 1px 0 rgba(255,255,255,.22),inset 0 0 0 .5px rgba(255,255,255,.12),inset 0 -1px 1px rgba(255,255,255,.08),0 0 0 .5px rgba(0,0,0,.6),0 8px 24px rgba(0,0,0,.45);
+  --bg:#161819; --card:#222426; --fg:#F5F5F5; --fg2:#9A9DA1; --line:rgba(255,255,255,.09);
+  --accent:#3E6AE1; --accent-text:#86A6F7; --data:#6C93F5; --warm-ink:#FFB36B; --accent-ink:#FFFFFF; --warm:#FF9F43; --good:#4CC36A; --bad:#FF6A63;
+  --fill:rgba(255,255,255,.08); --hero:#222426; --hero2:#2E3236; --ocean:#111314; --land:#25282A; --border:#3A3E42; --grat:rgba(255,255,255,.04);
+  --glass:rgba(52,55,58,.55); --glass-edge:inset 0 1px 0 rgba(255,255,255,.14),0 0 0 .5px rgba(0,0,0,.55),0 8px 22px rgba(0,0,0,.4);
+  --jet1:#8D96A6; --jet2:#FFFFFF; --jet3:#C3CBD9;
   --shadow:none; color-scheme:dark}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 html,body{height:100%}
@@ -329,6 +329,45 @@ h1{font:800 1.882rem/1.1 var(--round);letter-spacing:-.02em;margin:10px 0 8px}
 #toast.on{opacity:1;transform:translate(-50%,0)}
 @media (prefers-reduced-motion:reduce){.sheet{animation:none}#toast{transition:none}}
 @media (min-width:700px){.code{font-size:2.235rem}}
+/* ---------- flat, quiet layout inspired by car companion apps ---------- */
+.ic{stroke-width:1.6}
+.large::before{content:none}
+h1{font-weight:600;letter-spacing:-.01em}
+.code,.hero .big,.tile b,.yh b,.hero .three b,.plist .big,.msum b,.empty h2,.sl .huge,.sl .big2,.rowap b{font-weight:500}
+.c2{font-weight:500}
+#tabs button[aria-selected="true"]{color:var(--fg)}
+.large .seg button[aria-pressed="true"]{color:var(--fg)}
+.search{border-radius:10px;flex:1;min-width:0;margin:0}
+.srch{display:flex;align-items:center;gap:8px;margin:2px 0 8px}
+.srch .seg{margin:0;flex-wrap:nowrap;flex:none}
+.large .srch .seg,.large .srch .seg button{border-radius:10px}
+.large .srch .seg button{border-radius:7px}
+.status{margin:-2px 0 0;font-size:0.824rem;color:var(--fg2)}
+.meter{display:flex;align-items:center;gap:8px;color:var(--fg);font-weight:500}
+.meter i{flex:none;width:34px;height:12px;border-radius:3px;background:var(--fill);overflow:hidden;box-shadow:0 0 0 1px var(--line)}
+.meter i b{display:block;height:100%;background:var(--good)}
+.status>div+div{margin-top:3px}
+.jet{display:block;width:100%;height:230px;overflow:visible;margin:8px auto 6px;filter:drop-shadow(0 18px 14px rgba(0,0,0,.28))}
+.qa{display:grid;grid-template-columns:repeat(4,1fr);margin:0 0 14px}
+.qa button{display:flex;flex-direction:column;align-items:center;gap:7px;min-height:60px;padding:8px 0;text-align:center;color:var(--fg2);font-size:0.706rem;font-weight:500;border-radius:10px}
+.qa button:active{background:var(--fill)}
+.qa .ic{width:28px;height:28px}
+.btn{border-radius:8px;font-weight:600}
+.btn.sm{border-radius:8px}
+.chips button,.chip{border-radius:7px}
+.al{border-radius:8px}
+.fcard,.card,.tile,.banner,.pass,.hero{border-radius:12px}
+.clist{background:none;border-radius:0;margin:0}
+.srow,.srow .crow{background:var(--bg)}
+.srow .crow:active{background:var(--card)}
+.srow{border-bottom:.5px solid var(--line)}
+.srow+.srow{border-top:0}
+.crow{padding:16px 2px}
+.grp{background:none;border-radius:0;border-top:.5px solid var(--line);border-bottom:.5px solid var(--line)}
+.row{min-height:54px;padding:10px 2px}
+.plist .row{padding:12px 2px}
+.gt{font-size:0.941rem;font-weight:500;letter-spacing:0;text-transform:none;color:var(--fg);margin:24px 2px 8px}
+.hint{margin-inline:2px}
 </style>
 
 <div id="app">
@@ -367,6 +406,8 @@ const LS={
   set(k,v){try{localStorage.setItem(k,JSON.stringify(v));return true}catch(e){return false}}
 };
 const I={
+ passport:'<rect x="5" y="3" width="14" height="18" rx="2"/><circle cx="12" cy="10" r="3.5"/><path d="M9 17h6"/>',
+ down:'<path d="M12 4v11M7 11l5 5 5-5M5 20h14"/>',up:'<path d="M12 16V5M7 9l5-5 5 5M5 20h14"/>',
  plus:'<path d="M12 5v14M5 12h14"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="M20 20l-4-4"/>',
  list:'<path d="M4 6h16M4 12h16M4 18h10"/>',map:'<circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3.5 3 14.5 0 18M12 3c-3 3.5-3 14.5 0 18"/>',
  chart:'<path d="M5 20V10M12 20V4M19 20v-7"/>',gear:'<path d="M4 7h9M17 7h3M4 17h3M11 17h9"/><circle cx="15" cy="7" r="2"/><circle cx="9" cy="17" r="2"/>',
@@ -634,9 +675,26 @@ function backupBanner(){
   if(last&&days<30)return '';
   const msg=last?`Your last backup was ${days} days ago.`:'Your flights live only on this device.';
   return `<div class="banner"><div><b>${msg}</b><span>Export a backup so you can restore them if Safari data is cleared.</span></div><div class="bbtns"><button class="btn sm primary" data-act="export-json">Back up</button><button class="btn sm" data-act="snooze">Later</button></div></div>`}
+function statusHtml(){
+  const past=flights.filter(f=>!isFut(f)),y=String(new Date().getFullYear()),g=goals[y]||{};
+  const yl=past.filter(f=>f.date.startsWith(y)),ykm=yl.reduce((s,f)=>s+fx(f).km,0),km=past.reduce((s,f)=>s+fx(f).km,0);
+  const [pct,text]=g.flights?[yl.length/g.flights,`${yl.length} of ${g.flights} flights in ${y}`]:g.km?[ykm/g.km,`${fmtDist(ykm)} of ${fmtDist(g.km)} in ${y}`]:[(km%40075)/40075,`${fmtDist(km)} · ${(km/40075).toFixed(1)}× around Earth`];
+  const next=flights.filter(isFut).sort((a,b)=>a.date.localeCompare(b.date))[0],last=[...past].sort((a,b)=>b.date.localeCompare(a.date))[0];
+  const line=next?`Next: ${apShow(next.to).city} · ${inDays(next.date)}`:last?`Landed in ${apShow(last.to).city} · ${fmtDate(last.date)}`:'';
+  return `<div class="status"><div class="meter"><i><b style="width:${Math.round(Math.min(1,pct)*100)}%"></b></i>${esc(text)}</div>${line?`<div>${esc(line)}</div>`:''}</div>`}
+const JET=`<svg class="jet" viewBox="0 13 94 87" aria-hidden="true"><defs>
+ <linearGradient id="hj-fus" x1="0" y1="0" x2="1" y2="0"><stop offset="0" style="stop-color:var(--jet1)"/><stop offset=".4" style="stop-color:var(--jet2)"/><stop offset="1" style="stop-color:var(--jet1)"/></linearGradient>
+ <linearGradient id="hj-wing" x1="0" y1="0" x2="1" y2="1"><stop offset="0" style="stop-color:var(--jet2)"/><stop offset="1" style="stop-color:var(--jet3)"/></linearGradient></defs>
+ <g transform="translate(50 50) rotate(62) scale(1.02) translate(-50 -50)">
+ <path d="M44 38 L6 60 L6 67 L44 55Z M56 38 L94 60 L94 67 L56 55Z M45 76 L29 88 L29 92 L45 85Z M55 76 L71 88 L71 92 L55 85Z" fill="url(#hj-wing)"/>
+ <rect x="22" y="49" width="7" height="15" rx="3.5" style="fill:var(--jet3)" transform="rotate(-14 25.5 56.5)"/><rect x="71" y="49" width="7" height="15" rx="3.5" style="fill:var(--jet3)" transform="rotate(14 74.5 56.5)"/>
+ <path d="M50 4C54.5 4 56.5 13 56.5 24V70C56.5 78 53.5 88 50 94C46.5 88 43.5 78 43.5 70V24C43.5 13 45.5 4 50 4Z" fill="url(#hj-fus)"/>
+ <path d="M47.2 12.2h5.6c0 2.9-1.4 4.2-2.8 4.2s-2.8-1.3-2.8-4.2z" fill="#1B2433"/></g></svg>`;
+const QA=[['share','passport','Passport'],['goals','trophy','Goals'],['export-json','down','Back up'],['import','up','Import']];
 function vFlights(){
-  return `<div class="scroll" id="sc"><div class="wrap"><header class="large"><div class="hrow"><h1>Flights</h1><div style="display:flex;align-items:center;gap:10px">${flights.length?`<div class="seg" data-seg="view" style="margin:0;flex-wrap:nowrap"><button data-v="compact" aria-pressed="${S.view==='compact'}" aria-label="Compact list">${ic('rows')}</button><button data-v="cards" aria-pressed="${S.view==='cards'}" aria-label="Large cards">${ic('cards')}</button></div>`:''}<button class="icon-btn" data-act="add" aria-label="Add a flight">${ic('plus')}</button></div></div>
-   ${flights.length?`<label class="search">${ic('search')}<input id="q" type="search" placeholder="Airport, airline, aircraft, year" value="${esc(S.q)}" autocomplete="off" autocapitalize="off"></label>
+  return `<div class="scroll" id="sc"><div class="wrap"><header class="large"><div class="hrow"><h1>My Flights</h1><button class="icon-btn" data-act="add" aria-label="Add a flight">${ic('plus')}</button></div>
+   ${flights.length?`${statusHtml()}${JET}<div class="qa">${QA.map(([a,i,l])=>`<button data-act="${a}">${ic(i)}<span>${l}</span></button>`).join('')}</div>
+   <div class="srch"><label class="search">${ic('search')}<input id="q" type="search" placeholder="Airport, airline, year" value="${esc(S.q)}" autocomplete="off" autocapitalize="off"></label><div class="seg" data-seg="view"><button data-v="compact" aria-pressed="${S.view==='compact'}" aria-label="Compact list">${ic('rows')}</button><button data-v="cards" aria-pressed="${S.view==='cards'}" aria-label="Large cards">${ic('cards')}</button></div></div>
    <div class="chips">${[['date','Date'],['from','From'],['to','To'],['airline','Airline'],['aircraft','Aircraft'],['trip','Trip']].map(([k,l])=>`<button data-sort="${k}" aria-pressed="${S.sort===k}">${l}${S.sort===k?(S.dir==='desc'?' ↓':' ↑'):''}</button>`).join('')}</div>`:''}</header>
    ${backupBanner()}
    <div id="list">${listHtml()}</div></div></div>`}

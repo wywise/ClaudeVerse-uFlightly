@@ -1,4 +1,4 @@
-const V = 'uflightly-024c796cd6';
+const V = 'uflightly-0afc3ce2f8';
 const FILES = ['./', 'index.html', 'd3.min.js', 'topojson-client.min.js', 'icon-180.png', 'icon-192.png', 'icon-512.png', 'manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(V).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== V).map(k => caches.delete(k)))).then(() => self.clients.claim())));
